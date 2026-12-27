@@ -1,16 +1,16 @@
-Kitchen Chiefs
+**Kitchen Chiefs**
 
 A 3D time-management cooking game built with Unity and C#.
 
-Project status: In development
+**Project status:** In development
 
-Overview
+**Overview**
 
 Kitchen Chiefs is a 3D cooking and kitchen-management game in which the player takes the role of a chef working against the clock. Customers' recipe orders arrive during each round, and the player must collect ingredients, prepare them at the appropriate stations, assemble the dishes on plates, and deliver the completed orders before time runs out.
 
 The gameplay focuses on quick movement, using kitchen stations efficiently, keeping track of multiple orders, and preparing the correct combination of ingredients under time pressure.
 
-Gameplay
+**Gameplay**
 
 A typical round follows this loop:
 
